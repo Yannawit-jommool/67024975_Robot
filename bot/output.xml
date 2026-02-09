@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.12.9 on win32)" generated="2026-02-09T15:58:01.164926" rpa="false" schemaversion="5">
+<suite id="s1" name="Ford" source="D:\bot\Ford.robot">
+<kw name="Open Browser" owner="SeleniumLibrary" type="SETUP">
+<msg time="2026-02-09T15:58:01.394144" level="INFO">Opening browser 'Chrome' to base url 'https://reg.up.ac.th/'.</msg>
+<arg>https://reg.up.ac.th/</arg>
+<arg>Chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-09T15:58:01.394144" elapsed="4.931052"/>
+</kw>
+<test id="s1-t1" name="F01_1_TC1 Login Success" line="31">
+<kw name="Input Username">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-09T15:58:06.327200" level="INFO">Typing text '67024975' into text field '//*[@id="username"]'.</msg>
+<msg time="2026-02-09T15:58:12.536089" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-9.png"&gt;&lt;img src="selenium-screenshot-9.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-02-09T15:58:12.536089" level="FAIL">Element with locator '//*[@id="username"]' not found.</msg>
+<arg>//*[@id="username"]</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2026-02-09T15:58:06.327200" elapsed="6.210937">Element with locator '//*[@id="username"]' not found.</status>
+</kw>
+<status status="FAIL" start="2026-02-09T15:58:06.326198" elapsed="6.212938">Element with locator '//*[@id="username"]' not found.</status>
+</kw>
+<kw name="Input Password">
+<status status="NOT RUN" start="2026-02-09T15:58:12.539136" elapsed="0.000000"/>
+</kw>
+<kw name="Click Login Button">
+<status status="NOT RUN" start="2026-02-09T15:58:12.539136" elapsed="0.000000"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>หน้าหลักนิสิต</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2026-02-09T15:58:12.539136" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-02-09T15:58:06.325196" elapsed="6.215043">Element with locator '//*[@id="username"]' not found.</status>
+</test>
+<test id="s1-t2" name="F01_2_TC2 Login Failed With Wrong Password" line="36">
+<kw name="Input Username">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-09T15:58:12.541237" level="INFO">Typing text '67024975' into text field '//*[@id="username"]'.</msg>
+<msg time="2026-02-09T15:58:17.781057" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-10.png"&gt;&lt;img src="selenium-screenshot-10.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-02-09T15:58:17.781057" level="FAIL">Element with locator '//*[@id="username"]' not found.</msg>
+<arg>//*[@id="username"]</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2026-02-09T15:58:12.541237" elapsed="5.239820">Element with locator '//*[@id="username"]' not found.</status>
+</kw>
+<status status="FAIL" start="2026-02-09T15:58:12.541237" elapsed="5.240820">Element with locator '//*[@id="username"]' not found.</status>
+</kw>
+<kw name="Input Wrong Password">
+<status status="NOT RUN" start="2026-02-09T15:58:17.782057" elapsed="0.000000"/>
+</kw>
+<kw name="Click Login Button">
+<status status="NOT RUN" start="2026-02-09T15:58:17.782057" elapsed="0.000000"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>รหัสผ่านไม่ถูกต้อง</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2026-02-09T15:58:17.783058" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-02-09T15:58:12.540239" elapsed="5.242819">Element with locator '//*[@id="username"]' not found.</status>
+</test>
+<test id="s1-t3" name="F02_1_TC1 Calculate GPA Normal" line="41">
+<kw name="Input Username">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-09T15:58:17.784364" level="INFO">Typing text '67024975' into text field '//*[@id="username"]'.</msg>
+<msg time="2026-02-09T15:58:23.105058" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-11.png"&gt;&lt;img src="selenium-screenshot-11.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-02-09T15:58:23.106060" level="FAIL">Element with locator '//*[@id="username"]' not found.</msg>
+<arg>//*[@id="username"]</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2026-02-09T15:58:17.784364" elapsed="5.321696">Element with locator '//*[@id="username"]' not found.</status>
+</kw>
+<status status="FAIL" start="2026-02-09T15:58:17.783683" elapsed="5.322377">Element with locator '//*[@id="username"]' not found.</status>
+</kw>
+<kw name="Input Password">
+<status status="NOT RUN" start="2026-02-09T15:58:23.106850" elapsed="0.000000"/>
+</kw>
+<kw name="Click Login Button">
+<status status="NOT RUN" start="2026-02-09T15:58:23.106850" elapsed="0.000000"/>
+</kw>
+<kw name="Open GPA Page">
+<status status="NOT RUN" start="2026-02-09T15:58:23.106850" elapsed="0.000000"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>GPA</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2026-02-09T15:58:23.106850" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-02-09T15:58:17.783683" elapsed="5.324228">Element with locator '//*[@id="username"]' not found.</status>
+</test>
+<test id="s1-t4" name="F02_2_TC2 GPA Below Criteria" line="47">
+<kw name="Input Username">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-09T15:58:23.109191" level="INFO">Typing text '67024975' into text field '//*[@id="username"]'.</msg>
+<msg time="2026-02-09T15:58:28.325198" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-12.png"&gt;&lt;img src="selenium-screenshot-12.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-02-09T15:58:28.326227" level="FAIL">Element with locator '//*[@id="username"]' not found.</msg>
+<arg>//*[@id="username"]</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2026-02-09T15:58:23.109191" elapsed="5.217036">Element with locator '//*[@id="username"]' not found.</status>
+</kw>
+<status status="FAIL" start="2026-02-09T15:58:23.107911" elapsed="5.219316">Element with locator '//*[@id="username"]' not found.</status>
+</kw>
+<kw name="Input Password">
+<status status="NOT RUN" start="2026-02-09T15:58:28.327227" elapsed="0.000000"/>
+</kw>
+<kw name="Click Login Button">
+<status status="NOT RUN" start="2026-02-09T15:58:28.327227" elapsed="0.000000"/>
+</kw>
+<kw name="Open GPA Page">
+<status status="NOT RUN" start="2026-02-09T15:58:28.327227" elapsed="0.000000"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>เสี่ยงต่อการรีไทร์</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2026-02-09T15:58:28.328228" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-02-09T15:58:23.107911" elapsed="5.220317">Element with locator '//*[@id="username"]' not found.</status>
+</test>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-09T15:58:28.329230" elapsed="2.210648"/>
+</kw>
+<status status="FAIL" start="2026-02-09T15:58:01.165910" elapsed="29.373968"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="4" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Ford" id="s1" pass="0" fail="4" skip="0">Ford</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
